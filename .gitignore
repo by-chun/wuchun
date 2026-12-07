@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# 掌造本地回滚快照，不属于工程内容
+.webnex-snapshots/
+
+# 掌造 repo 工具的绑定状态记录（github|owner/repo|branch）
+repo.git
